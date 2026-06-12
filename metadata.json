@@ -1,0 +1,6 @@
+{
+  "name": "Fandora+",
+  "description": "Fandora+ is a high-fidelity K-POP fandom application with interactive crowdfunding elements and a live fan events map around Taipei Arena.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
